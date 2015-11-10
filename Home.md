@@ -2,5 +2,5 @@ Welcome to the dojo_rules wiki! In this wiki we'll provide you with information 
 
 All members should read the rules
 
-
+[https://github.com/deadlyvipers]
 
