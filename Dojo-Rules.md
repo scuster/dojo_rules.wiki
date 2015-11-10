@@ -1,1 +1,0 @@
-We will provide you a list of rules.
